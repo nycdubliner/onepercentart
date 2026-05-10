@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Per Cent for Art | Ireland</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <style>
+        #map { height: 600px; border-radius: 1rem; }
+        .custom-popup .leaflet-popup-content-wrapper {
+            background: #1e293b;
+            color: #f8fafc;
+            border-radius: 0.75rem;
+        }
+        .custom-popup .leaflet-popup-tip {
+            background: #1e293b;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-50 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <header class="mb-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <h1 class="text-4xl font-black tracking-tight text-sky-400">Per Cent for Art</h1>
+                <p class="text-slate-400">Exploring Ireland's Public Infrastructure Commissions</p>
+            </div>
+            <div class="flex gap-2">
+                <input type="text" id="search" placeholder="Search art, artists..." class="bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-sky-500 w-64">
+                <select id="source-filter" class="bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    <option value="">All Sources</option>
+                    <option value="dlr">DLR Public Art</option>
+                    <option value="dublin_canvas">Dublin Canvas</option>
+                </select>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2">
+                <div id="map" class="shadow-2xl border border-slate-800"></div>
+            </div>
+            <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 shadow-xl overflow-hidden flex flex-col h-[600px]">
+                <h2 class="text-xl font-bold mb-4 flex justify-between items-center">
+                    Artworks <span id="art-count" class="bg-sky-500/10 text-sky-400 px-3 py-1 rounded-full text-sm">0</span>
+                </h2>
+                <div id="art-list" class="space-y-4 overflow-y-auto flex-1 pr-2">
+                    <!-- List items will be injected here -->
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-12 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+            <p>&copy; 2026 Per Cent for Art Project. Data sources: TII, data.gov.ie, Smart Dublin.</p>
+        </footer>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:3001/api';
+        let map, markers = [];
+
+        async function init() {
+            map = L.map('map').setView([53.3498, -6.2603], 11);
+            L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+                subdomains: 'abcd',
+                maxZoom: 20
+            }).addTo(map);
+
+            await fetchArt();
+
+            document.getElementById('search').addEventListener('input', debounce(fetchArt, 300));
+            document.getElementById('source-filter').addEventListener('change', fetchArt);
+        }
+
+        async function fetchArt() {
+            const q = document.getElementById('search').value;
+            const source = document.getElementById('source-filter').value;
+            
+            const url = new URL(`${API_BASE}/artworks`);
+            if (q) url.searchParams.append('q', q);
+            if (source) url.searchParams.append('source', source);
+
+            try {
+                const response = await fetch(url);
+                const { data, count } = await response.json();
+                updateUI(data, count);
+            } catch (err) {
+                console.error('Failed to fetch art:', err);
+            }
+        }
+
+        function updateUI(artworks, count) {
+            document.getElementById('art-count').textContent = count;
+            
+            // Update Map
+            markers.forEach(m => map.removeLayer(m));
+            markers = [];
+
+            const listEl = document.getElementById('art-list');
+            listEl.innerHTML = '';
+
+            artworks.forEach(art => {
+                if (art.location && art.location.coordinates) {
+                    const [lon, lat] = art.location.coordinates;
+                    const marker = L.circleMarker([lat, lon], {
+                        radius: 8,
+                        fillColor: art.source === 'dlr' ? '#38bdf8' : '#fbbf24',
+                        color: '#fff',
+                        weight: 1,
+                        opacity: 1,
+                        fillOpacity: 0.8
+                    }).addTo(map);
+
+                    const popupContent = `
+                        <div class="custom-popup p-1">
+                            <h3 class="font-bold text-sky-400">${art.title}</h3>
+                            <p class="text-xs text-slate-300 mt-1">${art.artist || 'Unknown Artist'}</p>
+                            <p class="text-xs mt-2 line-clamp-3">${art.description}</p>
+                            ${art.website ? `<a href="${art.website}" target="_blank" class="text-sky-400 text-xs mt-2 block hover:underline">View Profile &rarr;</a>` : ''}
+                        </div>
+                    `;
+                    marker.bindPopup(popupContent);
+                    markers.push(marker);
+                }
+
+                // Update List
+                const item = document.createElement('div');
+                item.className = 'bg-slate-700/50 p-4 rounded-xl border border-slate-600 hover:border-sky-500/50 transition-all cursor-pointer group';
+                item.innerHTML = `
+                    <div class="flex justify-between items-start mb-1">
+                        <h4 class="font-bold text-slate-100 group-hover:text-sky-400">${art.title}</h4>
+                        <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-slate-800 text-slate-400">${art.source}</span>
+                    </div>
+                    <p class="text-sm text-slate-400 mb-2">${art.artist || 'Unknown Artist'} ${art.year ? `(${art.year})` : ''}</p>
+                    <p class="text-xs text-slate-500 line-clamp-2">${art.description}</p>
+                `;
+                item.onclick = () => {
+                    if (art.location) {
+                        map.setView([art.location.coordinates[1], art.location.coordinates[0]], 15);
+                        markers.find(m => m.getLatLng().lat === art.location.coordinates[1]).openPopup();
+                    }
+                };
+                listEl.appendChild(item);
+            });
+
+            if (markers.length > 0) {
+                const group = new L.featureGroup(markers);
+                map.fitBounds(group.getBounds().pad(0.1));
+            }
+        }
+
+        function debounce(func, wait) {
+            let timeout;
+            return function executedFunction(...args) {
+                const later = () => {
+                    clearTimeout(timeout);
+                    func(...args);
+                };
+                clearTimeout(timeout);
+                timeout = setTimeout(later, wait);
+            };
+        }
+
+        window.onload = init;
+    </script>
+</body>
+</html>

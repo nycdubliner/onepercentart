@@ -1,0 +1,1040 @@
+{
+  "type" : "FeatureCollection",
+  "features" : [
+    {
+      "type" : "Feature",
+      "id" : 2,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2247646780069399,
+          53.26993934906325
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 2,
+        "Name" : "Rowan Gillespie",
+        "Title" : "Pater and Ned",
+        "Description" : "Inspired by a sketch on the late Gerry Ryan show called Sil, Pater and Ned the sculpture depicts the characters who would have frequented the village square and The Sandyford House Pub. The artist felt such men were fast disappearing from modern Ireland and sees his sculpture as a monument to the ordinary man.",
+        "Location" : "Sandyford Village",
+        "year" : "1996",
+        "Latitude" : 53.26993934906325,
+        "Longitude" : -6.2247646780069399,
+        "ITM_X" : 718412.99899999984,
+        "ITM_Y" : 725870.78649999946
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 3,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2755264297172619,
+          53.269939233161679
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 3,
+        "Name" : "Agnes Conway",
+        "Title" : "Dreaming about The Celestial Mountain",
+        "Description" : "Dreaming about The Celestial Mountain is about journeys that will never be made except in the imagination. The path to the summit forms a labyrinth, and steps are inscribed with a poem that describes the preparations required for a successful journey.",
+        "Location" : "Marlay Park",
+        "year" : "2011",
+        "Latitude" : 53.269939233161679,
+        "Longitude" : -6.2755264297172619,
+        "ITM_X" : 715027.3479000004,
+        "ITM_Y" : 725787.87639999948
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 4,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2669441203793497,
+          53.272182629976506
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 4,
+        "Name" : "Catherine McCormack",
+        "Title" : "Pagan",
+        "Description" : "This piece was conceived when the artist was inspired by vast spaces and horizons being broken by standing monoliths, thus creating an energy and tension between the vertical and the horizontal. The use of the three forms was considered on many levels, drawing on elements such as earth, air and water.",
+        "Location" : "Marlay Park",
+        "year" : "1986",
+        "Latitude" : 53.272182629976506,
+        "Longitude" : -6.2669441203793497,
+        "ITM_X" : 715593.71050000004,
+        "ITM_Y" : 726051.3161999993
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 5,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2657785968045969,
+          53.275912108291408
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 5,
+        "Name" : "Eileen McDonagh",
+        "Title" : "Eclipse",
+        "Description" : "Eclipse stands directly on grass, appearing to defy gravity by not rolling over to allow the heavy element at the top to rest. The sculpture is cylindrical in form, standing upright with a thinner tube form emerging from its side on the same plane.",
+        "Location" : "Marlay Park",
+        "year" : "1983",
+        "Latitude" : 53.275912108291408,
+        "Longitude" : -6.2657785968045969,
+        "ITM_X" : 715661.37420000043,
+        "ITM_Y" : 726468.13209999911
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 6,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2667406270642374,
+          53.276518248256707
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 6,
+        "Name" : "Vincent Brown",
+        "Title" : "Necromancy",
+        "Description" : "The “Necromancer” springs from the grass, right arm out in a calm yet commanding gesture, directed towards a glaring head emerging from the grass some two metres away. The pieces are constructed from lengths of thick steel plate; the sections are cut, shaped and welded together to form the features of the figure.",
+        "Location" : "Marlay Park",
+        "year" : "1987",
+        "Latitude" : 53.276518248256707,
+        "Longitude" : -6.2667406270642374,
+        "ITM_X" : 715595.5828999998,
+        "ITM_Y" : 726534.01290000044
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 7,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2671950846628945,
+          53.276608309770118
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 7,
+        "Name" : "Cathy Carman",
+        "Title" : "Solitary Figure",
+        "Description" : "Standing still and alien-like, from one side of the Solitary Figure the sun reflects the metallic stainless steel shine and the sculpture appears as though it were a ?two-dimensional image from a future age. From the opposite side the cut out shape is a dark menacing shadow emerging from the trees. ",
+        "Location" : "Marlay Park",
+        "year" : "1983",
+        "Latitude" : 53.276608309770118,
+        "Longitude" : -6.2671950846628945,
+        "ITM_X" : 715565.03359999973,
+        "ITM_Y" : 726543.29790000059
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 8,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2427161792087595,
+          53.288355270768136
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 8,
+        "Name" : "Cliodhna Cussen",
+        "Title" : "Freewheeling Champ",
+        "Description" : "This piece was commissioned at the behest of the bicycle shopkeeper in Dundrum who supplied parts and gave encouragement to the young Stephen Roche. The bronze design represents bicycle gears, the lettered granite circle the movement of the cycle wheels.",
+        "Location" : "Dundrum Town Centre, Dundrum",
+        "year" : "1994",
+        "Latitude" : 53.288355270768136,
+        "Longitude" : -6.2427161792087595,
+        "ITM_X" : 717165.30649999995,
+        "ITM_Y" : 727890.08850000054
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 9,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2456092577278053,
+          53.292098382082472
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 9,
+        "Name" : "Unknown",
+        "Title" : "Usher Monument",
+        "Description" : "The Usher Monument was erected to the memory of the late Dr. Isaac Usher. It takes the form of a granite fountain with four baths designed to collect water from cast iron fittings. The pillar is ribbed delicately and takes the form of an obelisk.",
+        "Location" : "Opposite Dundrum Shopping Centre, Main Street, Dundrum",
+        "year" : "1917",
+        "Latitude" : 53.292098382082472,
+        "Longitude" : -6.2456092577278053,
+        "ITM_X" : 716962.20449999999,
+        "ITM_Y" : 728301.79539999925
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 10,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1969521335462892,
+          53.28658304191125
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 10,
+        "Name" : "Julie Merriman/ Nicos Nicolaou",
+        "Title" : "Conversation",
+        "Description" : "This work was commissioned for the residents of the three purpose-built homes for senior citizens at Ard Lorcan Villas. It is wall-mounted and based upon the structure of a crossword. The selection of words was chosen to help create a welcoming atmosphere.",
+        "Location" : "Ard Lorcan, Stillorgan",
+        "year" : "1997",
+        "Latitude" : 53.28658304191125,
+        "Longitude" : -6.1969521335462892,
+        "ITM_X" : 720221.27529999986,
+        "ITM_Y" : 727768.93370000087
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 11,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1854844769762014,
+          53.304770194054996
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 11,
+        "Name" : "Dan McCarthy",
+        "Title" : "Cut Out People",
+        "Description" : "The piece depicts the human form in two different, two-dimensional profiles intersected at right angles and this is highlighted by the painted pattern on the figures. No one figure is central, both seem to flow, jump and dance in and out of each other in a jubilant and graceful movement.",
+        "Location" : "Blackrock Park",
+        "year" : "1986",
+        "Latitude" : 53.304770194054996,
+        "Longitude" : -6.1854844769762014,
+        "ITM_X" : 720934.43570000026,
+        "ITM_Y" : 729811.71660000086
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 12,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1739505405495692,
+          53.298985870971272
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 12,
+        "Name" : "Rowan Gillespie",
+        "Title" : "Blackrock Dolmen",
+        "Description" : "Blackrock Dolmen depicts three elegantly elongated figures holding up a large capstone to symbolise the essence of Blackrock. The figures, two male and one female, are of cast bronze, whilst the capstone is of lighter resin bronze on fibreglass and is in the typical triangular form of dolmens. ",
+        "Location" : "Blackrock By-pass, Blackrock",
+        "year" : "1987",
+        "Latitude" : 53.298985870971272,
+        "Longitude" : -6.1739505405495692,
+        "ITM_X" : 721719.52969999984,
+        "ITM_Y" : 729187.76410000026
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 13,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1769666543701955,
+          53.296907916773222
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 13,
+        "Name" : "Nicos Nicolaou",
+        "Title" : "Face the Earth",
+        "Description" : "This work was commissioned as part of a new Corporation Housing scheme. The idea behind the work is based upon the abstract patterns formed by the roads, paths and streets of the development. To elevate this aspect of the commission, a low-relief of straight lines and small circles was used.",
+        "Location" : "Sweetmans Avenue, off Carysfort Avenue, Blackrock",
+        "year" : "1999",
+        "Latitude" : 53.296907916773222,
+        "Longitude" : -6.1769666543701955,
+        "ITM_X" : 721524.40259999968,
+        "ITM_Y" : 728951.44539999962
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 14,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1777259525629917,
+          53.296471440825236
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 14,
+        "Name" : "Niall O’Neill",
+        "Title" : "Repose",
+        "Description" : "Inspired by the concept of the land as Earth Mother, this sculpture takes the form of a reclining protective mother, holding her infant gently but firmly. It is a statement about our intimate and primordial dependence on the land and how it has nurtured us physically, mentally and spiritually over time.",
+        "Location" : "Brookfield Grove, off Carysfort Avenue",
+        "year" : "1992",
+        "Latitude" : 53.296471440825236,
+        "Longitude" : -6.1777259525629917,
+        "ITM_X" : 721475.03089999966,
+        "ITM_Y" : 728901.59369999915
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 15,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1704305972632509,
+          53.297599782848373
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 15,
+        "Name" : "Colm Brennan",
+        "Title" : "Stele for Cecil King",
+        "Description" : "Dedicated to the memory of painter Cecil King, this piece was erected specifically to be interactive for young children. The geometric form in red painted steel stands monumental and proud against a mid-ground of the surrounding greenery.",
+        "Location" : "Toverna Park, Blackrock",
+        "year" : "1986",
+        "Latitude" : 53.297599782848373,
+        "Longitude" : -6.1704305972632509,
+        "ITM_X" : 721958.08629999962,
+        "ITM_Y" : 729039.55660000071
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 16,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1495593180461245,
+          53.295977108905561
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 16,
+        "Name" : "Hugh Lorigan",
+        "Title" : "River Gods/ Ecosystem",
+        "Description" : "This mural incorporates brightly coloured ceramic vessels and plaques depicting human, animal and marine forms. The vessels refer to ancient earthenware jars used for the containment and transportation of liquids, a direct reference to the function of the building in which they are housed. The face panels allude to the watchful river Gods.",
+        "Location" : "West Pier Pumping Station Viewing by Appointment Only - contact dlr Arts office,",
+        "year" : "1991",
+        "Latitude" : 53.295977108905561,
+        "Longitude" : -6.1495593180461245,
+        "ITM_X" : 723353.89329999965,
+        "ITM_Y" : 728894.85610000044
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 17,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1422880084883218,
+          53.295315765431766
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 17,
+        "Name" : "Sandra Bell",
+        "Title" : "The Gift",
+        "Description" : "The Gift depicts a curved abstract figure holding a bowl. It is inspired by Maggie Maloney, the original owner of the site, who was a fishmonger all her life and bequeathed her house to the County Council. The piece is adorned with fish scales and waves and the bowl is overflowing with water. ",
+        "Location" : "Bentley Villas, Dún Laoghaire",
+        "year" : "2006",
+        "Latitude" : 53.295315765431766,
+        "Longitude" : -6.1422880084883218,
+        "ITM_X" : 723840.47759999987,
+        "ITM_Y" : 728833.85689999908
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 18,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1406739240870953,
+          53.292046339332884
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 18,
+        "Name" : "Grace Weir",
+        "Title" : "Eclipse",
+        "Description" : "This work consists of four separate bronze discs, representing an eclipse, sited on four different walls in the housing development. The work is set into the fabric of the wall at a height and each piece is surrounded by brickwork detail.",
+        "Location" : "Library Road, Dún Laoghaire",
+        "year" : "1998",
+        "Latitude" : 53.292046339332884,
+        "Longitude" : -6.1406739240870953,
+        "ITM_X" : 723957.53299999982,
+        "ITM_Y" : 728472.91559999995
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 19,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1342260183858297,
+          53.29414173209868
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 19,
+        "Name" : "Sadbh O’Neill",
+        "Title" : "Journey Through the Centre of the Earth",
+        "Description" : "Commissioned as part of the Per Cent for Art Scheme, this unconventional ‘landscape’ encourages us to consider the theme of water. The work takes the form of a cross section through a segment of the Earth’s crust, on top of which sits a town surrounded by fields and trees.",
+        "Location" : "County Hall, Dún Laoghaire",
+        "year" : "1999",
+        "Latitude" : 53.29414173209868,
+        "Longitude" : -6.1342260183858297,
+        "ITM_X" : 724381.27049999963,
+        "ITM_Y" : 728717.24410000071
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 20,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1323934694824844,
+          53.293297935993508
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 20,
+        "Name" : "Andrew O’Connor",
+        "Title" : "Christ the King",
+        "Description" : "Unveiled here in 1978, this monument was first exhibited at the Paris Salon of 1926 and brought to Ireland by subscriptions raised from persons of all religious denominations. The three scenes depicted on the tall bronze pillar are the stages of Christ’s death and the resurrection.",
+        "Location" : "Haigh Terrace, Dún Laoghaire",
+        "year" : "Circa 1920",
+        "Latitude" : 53.293297935993508,
+        "Longitude" : -6.1323934694824844,
+        "ITM_X" : 724505.8786000004,
+        "ITM_Y" : 728626.55939999968
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 21,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1317581293157355,
+          53.293800008069113
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 21,
+        "Name" : "Aird-engineer",
+        "Title" : "George IV Testemonial",
+        "Description" : "This monument pays tribute to King George IV and the renaming of Dunleary. It also records the laying of the first stone of the harbour in 1817. The base is a huge mound of granite upon which sits four large granite spheres, holding up the monument pillar.",
+        "Location" : "East Pier, Dún Laoghaire",
+        "year" : "1823",
+        "Latitude" : 53.293800008069113,
+        "Longitude" : -6.1317581293157355,
+        "ITM_X" : 724546.76919999998,
+        "ITM_Y" : 728683.52470000088
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 22,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1239533267697581,
+          53.289097000050475
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 22,
+        "Name" : "Rachel Joynt",
+        "Title" : "Mothership",
+        "Description" : "This cast bronze and stainless steel piece depicts a sea urchin positioned on its side as if suspended in motion leaving a trail of metal silver droplets. It is as if the sea urchin has been thrown up onto the shore by a wave.",
+        "Location" : "Newtownsmith, Sandycove",
+        "year" : "1998",
+        "Latitude" : 53.289097000050475,
+        "Longitude" : -6.1239533267697581,
+        "ITM_X" : 725080.76489999983,
+        "ITM_Y" : 728173.9263000004
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 23,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.123212130071467,
+          53.28846600859049
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 23,
+        "Name" : "Niall O’Neill",
+        "Title" : "Archer II",
+        "Description" : "Originally sited in Marlay Park, Archer II was designed with children in mind. The work deals with the tension and release of energy and specifically expresses a momentary release of energy; frozen time, petrified, solidified.",
+        "Location" : "Newtownsmith, Sandycove",
+        "year" : "1985",
+        "Latitude" : 53.28846600859049,
+        "Longitude" : -6.123212130071467,
+        "ITM_X" : 725132.02139999997,
+        "ITM_Y" : 728105.02329999954
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 24,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1226209480272109,
+          53.286566107001534
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 24,
+        "Name" : "Julie Merriman/ Nicos Nicolaou",
+        "Title" : "Sky Tables",
+        "Description" : "This work was commissioned as part of the refurbishment scheme of Glasthule Buildings. The idea for this work came from the design of the buildings themselves and the manner in which they are stacked, one upon the other. The artists wanted to repeat this stacking pattern within a structure that pointed to the farthest places imaginable.",
+        "Location" : "Glasthule Buildings, Glasthule",
+        "year" : "1997",
+        "Latitude" : 53.286566107001534,
+        "Longitude" : -6.1226209480272109,
+        "ITM_X" : 725176.98770000041,
+        "ITM_Y" : 727894.68590000086
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 25,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1262351087041509,
+          53.287665331389341
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 25,
+        "Name" : "Dick Joynt",
+        "Title" : "Celebration",
+        "Description" : "A central theme of Joynt’s work is the celebration of family and humanity. In this sculpture the mother, with unrelenting strength, holds aloft the curled child. The simple curved forms and the balanced bulk of the figures gives the work a monumental, timeless and universal quality that is fitting for this residential location.",
+        "Location" : "Eden Park, Glasthule",
+        "year" : "1986",
+        "Latitude" : 53.287665331389341,
+        "Longitude" : -6.1262351087041509,
+        "ITM_X" : 724932.82550000027,
+        "ITM_Y" : 728010.65450000018
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 26,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1342940465797797,
+          53.286808190065528
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 26,
+        "Name" : "Noel Scullion",
+        "Title" : "Sun Worshipper",
+        "Description" : "This sculpture is based on a section of solid shadow of a seated woman aligned in a north-south direction and with the noon summer solstice. The sun shines through a vacant section allowing a beam of light to pass through its own shadow for 10 minutes at midday.",
+        "Location" : "Crosthwaite Park, Dún Laoghaire",
+        "year" : "1986",
+        "Latitude" : 53.286808190065528,
+        "Longitude" : -6.1342940465797797,
+        "ITM_X" : 724398.0421000002,
+        "ITM_Y" : 727901.2332000006
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 27,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1518088949056162,
+          53.2817454770165
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 27,
+        "Name" : "Richard Enda King",
+        "Title" : "Vigil",
+        "Description" : "The theme of Vigil is based on the mythological Phoenix and is conceived as a flame form. The sculptor has interpreted this theme as being symbolic of the ever present and continuous vigilance of the fire station personnel. The sculpture is fabricated in sheet steel. ",
+        "Location" : "Kill Avenue, Fire Station",
+        "year" : "1990",
+        "Latitude" : 53.2817454770165,
+        "Longitude" : -6.1518088949056162,
+        "ITM_X" : 723244.90519999992,
+        "ITM_Y" : 727307.63169999979
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 28,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1482945665921482,
+          53.281829939765579
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 28,
+        "Name" : "Karen O’Riordan",
+        "Title" : "Mosaic Trees",
+        "Description" : "These brightly coloured mosaic trees are sited on a wall in Carriglea Gardens estate.  The work was created using a variety of ceramic tiles in a broad spectrum of cheerful colours.",
+        "Location" : "Carriglea Gardens, Carriglea",
+        "year" : "1997",
+        "Latitude" : 53.281829939765579,
+        "Longitude" : -6.1482945665921482,
+        "ITM_X" : 723478.98819999956,
+        "ITM_Y" : 727323.09539999999
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 29,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1397086146330198,
+          53.27905712761082
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 29,
+        "Name" : "Derek Whitticase",
+        "Title" : "Sunflowers",
+        "Description" : "This work consists of two sunflowers carved in relief in limestone and sited beside each other. The piece is mounted on a wall making the artworks appear like two stone pictures.",
+        "Location" : "St. Kevins Close, Sallynoggin, Dún Laoghaire",
+        "year" : null,
+        "Latitude" : 53.27905712761082,
+        "Longitude" : -6.1397086146330198,
+        "ITM_X" : 724059.5075000003,
+        "ITM_Y" : 727029.47709999979
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 30,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1314342304127756,
+          53.278456356770526
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 30,
+        "Name" : "Tom Glendon",
+        "Title" : "Old Dalkey Head",
+        "Description" : "Old Dalkey Head is a study in the form of the elongation of a head in a setting, which though intimate, relates to the nearby quarry from which most of Dún Laoghaire was built. The use of granite and the theme of this piece reflects the historical importance of this material in the Dalkey area.",
+        "Location" : "Swan’s Hollow, Upper Glenageary Road",
+        "year" : "1986",
+        "Latitude" : 53.278456356770526,
+        "Longitude" : -6.1314342304127756,
+        "ITM_X" : 724613.00370000023,
+        "ITM_Y" : 726977.03490000032
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 31,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1466052442724575,
+          53.274526170775012
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 31,
+        "Name" : "Cliodhna Cussen",
+        "Title" : "Bird Bath",
+        "Description" : "This tapering pillar carved with woodland motifs represents the fringes of the woods in early summer, beautifully resembling a bird bath.",
+        "Location" : "Rochestown Gardens, Rochestown House, off Sallynoggin Road",
+        "year" : "1997",
+        "Latitude" : 53.274526170775012,
+        "Longitude" : -6.1466052442724575,
+        "ITM_X" : 723612.70390000008,
+        "ITM_Y" : 726513.4355999995
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 32,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1587708510818358,
+          53.260214651324482
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 32,
+        "Name" : "Agnes Conway",
+        "Title" : "Theatre",
+        "Description" : "Theatre is a sculptural group consisting of 6 ‘Performers’ and 7 ‘Audience’, each cast in granite. It represents an aspiration to a more ideal world where the ability to recognise and accept the evils and flaws in human nature allows one to move forward without being changed or scarred by them.",
+        "Location" : "Cabinteely Park",
+        "year" : "2010",
+        "Latitude" : 53.260214651324482,
+        "Longitude" : -6.1587708510818358,
+        "ITM_X" : 722842.41610000003,
+        "ITM_Y" : 724900.23509999923
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 33,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1206460473239384,
+          53.268960198204212
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 33,
+        "Name" : "Michael Whelan",
+        "Title" : "Mother and Child",
+        "Description" : "This sculpture is an abstract figurative bronze form mounted on a granite plinth and depicts a mother and child embracing.  The inspiration for this work comes from the flower of the plant known as Lords and Ladies. The sculpture is situated in Ballinclea Heights family park.",
+        "Location" : "Ballinclea Heights, Killiney",
+        "year" : "2008",
+        "Latitude" : 53.268960198204212,
+        "Longitude" : -6.1206460473239384,
+        "ITM_X" : 725360.16999999993,
+        "ITM_Y" : 725939.41190000065
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 34,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1148898498510507,
+          53.266504277934587
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 34,
+        "Name" : "Niall O’Neill",
+        "Title" : "Thus Daedalus Flew",
+        "Description" : "Thus Daedalus Flew celebrates both the great Irish wordsmith, James Joyce, in his literary incarnation as Stephen Daedalus; and the mythological inventor, sculptor, and bronze-smith Daedalus, father of Icarus. The piece has many layers of meaning and is concerned with man’s quest to fly at every level, physical, mental and spiritual.",
+        "Location" : "Entrance to Killiney Hill Park",
+        "year" : "1986",
+        "Latitude" : 53.266504277934587,
+        "Longitude" : -6.1148898498510507,
+        "ITM_X" : 725751.29860000033,
+        "ITM_Y" : 725676.29230000079
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 35,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1132803352402512,
+          53.25735028583653
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 35,
+        "Name" : "Cathy MacAleavey",
+        "Title" : "Spend a Penny?",
+        "Description" : "The piece consists of three restroom symbols – male, female and disabled. The sculptor used Celtic figures in the symbols set with the background of the Dublin mountains. The pieces were made using many textures, then cast in bronze. A green patina was used on the bronze to reflect their location near the sea.",
+        "Location" : "Killiney Beach carpark (exterior of public toilet building)",
+        "year" : "2001",
+        "Latitude" : 53.25735028583653,
+        "Longitude" : -6.1132803352402512,
+        "ITM_X" : 725885.5393000003,
+        "ITM_Y" : 724660.70670000091
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 36,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.121669266848464,
+          53.244265470418178
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 36,
+        "Name" : "Maurice MacDonagh",
+        "Title" : "Untitled",
+        "Description" : "This monumental piece stands at the entrance to Cromlech Fields housing estate. It is made from two large pieces of granite with a bronze section connecting them and is reminiscent of dolmens acting as a gateway to the estate.",
+        "Location" : "Entrance to Cromlech Fields, Killiney Hill Road",
+        "year" : "1997",
+        "Latitude" : 53.244265470418178,
+        "Longitude" : -6.121669266848464,
+        "ITM_X" : 725364.12359999958,
+        "ITM_Y" : 723190.22790000029
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 37,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1287882527286159,
+          53.240763508214805
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 37,
+        "Name" : "Tom Glendon",
+        "Title" : "Dun Rath Group",
+        "Description" : "The three-piece sculpture reflects a family group in a setting echoing a pastoral landscape, at a busy junction with Killiney Hill as a backdrop. The Dun Rath Group explores the theme of standing stones whose form and distinct sloping tops combine to echo the ancient stonework of Rathdown barony.",
+        "Location" : "Loughlinstown roundabout on the N11",
+        "year" : "1995",
+        "Latitude" : 53.240763508214805,
+        "Longitude" : -6.1287882527286159,
+        "ITM_X" : 724899.23190000001,
+        "ITM_Y" : 722788.1612999998
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 38,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1242264734664795,
+          53.230060956674016
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 38,
+        "Name" : "Dorothy Heywood",
+        "Title" : "Untitled",
+        "Description" : "Commissioned as part of the Per Cent for Art Scheme, this is a series of colourful, locally inspired images in bronze and mosaic panels, inset into the pavement along the main street.",
+        "Location" : "Shankill Village",
+        "year" : "1997",
+        "Latitude" : 53.230060956674016,
+        "Longitude" : -6.1242264734664795,
+        "ITM_X" : 725234.92920000013,
+        "ITM_Y" : 721605.44050000049
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 39,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1201444611988798,
+          53.211536642650486
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 39,
+        "Name" : "Terry O’Farrell",
+        "Title" : "Family History",
+        "Description" : "A circular pathway in clay holding personal memories of families within this small Dublin community. The hopes and dreams of the children are inlaid into the centre of each slab and will only come to light over time as one surface fades to reveal the inlaid drawings of the next generation below. ",
+        "Location" : "Cois Cairn, Bray",
+        "year" : "2001-2003",
+        "Latitude" : 53.211536642650486,
+        "Longitude" : -6.1201444611988798,
+        "ITM_X" : 725561.61220000032,
+        "ITM_Y" : 719551.70299999975
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 40,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1316050564972597,
+          53.292945427794272
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 40,
+        "Name" : "Katherine Lamb",
+        "Title" : "Untitled",
+        "Description" : "Commissioned under the Per Cent for Art Scheme, this hand-crafted glass art is located on the return of a staircase at the Moran Park entrance to the LexIcon. The piece explores mapmaking, sea charts and floral taxonamy and is inspired by the geography and nature of Dún Laoghaire.",
+        "Location" : "Lexicon, Dun Laoghaire",
+        "year" : "2014",
+        "Latitude" : 53.292945427794272,
+        "Longitude" : -6.1316050564972597,
+        "ITM_X" : 724559.45930000022,
+        "ITM_Y" : 728588.71529999934
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 41,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1658333328176766,
+          53.28167000037098
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 41,
+        "Name" : "Thomas Glendon",
+        "Title" : "1916 Commemorative Sculpture",
+        "Description" : "This sculpture, commissioned by renowned artist Thomas Glendon, honours those who died in the Rising and are buried at Deansgrange Cemetery.",
+        "Location" : "Deansgrange Cemetery",
+        "year" : "2016",
+        "Latitude" : 53.28167000037098,
+        "Longitude" : -6.1658333328176766,
+        "ITM_X" : 722310.00540000014,
+        "ITM_Y" : 727275.1389000006
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 42,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1905555554765499,
+          53.256940000150109
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 42,
+        "Name" : "Eileen MacDonagh",
+        "Title" : "You must go, I can’t go on, I’ll go on",
+        "Description" : "This sculpture was commissioned as part of the new Civic Campus and the artist was asked to take inspiration from the life and/or work of Beckett.\u00A0 Eileen MacDonagh, who was awarded the commission, created a large-scale sculpture from granite – a material which has been so important in shaping the landscape of the area.\u00A0 Beckett was born in the area, very close to the site of the Civic Campus, and it influenced his work to a large degree.\u00A0",
+        "Location" : "Samuel Beckett Civic Campus, Ballogan",
+        "year" : "2016",
+        "Latitude" : 53.256940000150109,
+        "Longitude" : -6.1905555554765499,
+        "ITM_X" : 720731.24129999988,
+        "ITM_Y" : 724481.76080000028
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 43,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.2652274104680545,
+          53.27588581181633
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 43,
+        "Name" : "Eileen MacDonagh",
+        "Title" : "Abstract cube",
+        "Description" : "Abstract cube sculpture.",
+        "Location" : "Marlry Park",
+        "year" : "1997",
+        "Latitude" : 53.27588581181633,
+        "Longitude" : -6.2652274104680545,
+        "ITM_X" : 715698.20260000043,
+        "ITM_Y" : 726466.09860000014
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 44,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1335140058345141,
+          53.297147700728495
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 44,
+        "Name" : "Fiona Mulholland",
+        "Title" : "The Hobblers",
+        "Description" : "Commissioned by Harbour Company.  The artwork is in recognition of the perilous work the Hobbling Community once performed in guiding incoming vessels safely into the port of Dún Laoghaire and assisting mooring right up to the 1930’s.",
+        "Location" : "Coal pier, Dún Laoghaire Harbour",
+        "year" : "2002",
+        "Latitude" : 53.297147700728495,
+        "Longitude" : -6.1335140058345141,
+        "ITM_X" : 724419.99430000037,
+        "ITM_Y" : 729052.91279999912
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 46,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1328489287218924,
+          53.295149537240384
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 46,
+        "Name" : "Eamonn O’Doherty",
+        "Title" : "Gaoth na Saile",
+        "Description" : "Commissioned by Harbour Company. A sculpture of stylised boat sails. ",
+        "Location" : "Plaza, Dún Laoghaire Ferry Terminal",
+        "year" : null,
+        "Latitude" : 53.295149537240384,
+        "Longitude" : -6.1328489287218924,
+        "ITM_X" : 724470.13410000037,
+        "ITM_Y" : 728831.76559999958
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 47,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          -6.1330239316371404,
+          53.295144011751354
+        ]
+      },
+      "properties" : {
+        "OBJECTID" : 47,
+        "Name" : "Orla Kaminska",
+        "Title" : "The Serpentine seat",
+        "Description" : "Commissioned by Harbour Company. A sinuous mosaic seat.",
+        "Location" : "Plaza, Dún Laoghaire Ferry Terminal",
+        "year" : null,
+        "Latitude" : 53.295144011751354,
+        "Longitude" : -6.1330239316371404,
+        "ITM_X" : 724458.48510000017,
+        "ITM_Y" : 728830.84600000083
+      }
+    }
+  ]
+}
